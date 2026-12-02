@@ -1,0 +1,6 @@
+.env
+*.csv
+*.parquet
+*.zip
+.databricks/
+__pycache__/
